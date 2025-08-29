@@ -5,13 +5,16 @@
   box-sizing: border-box;
 }
 
+body {
+  background-color: var(--gray-400);
+}
+
 ul {
   list-style: none;
 }
 
 .container {
-  max-width: 1040px;
+  width: 1040px;
 
-  padding-inline: 163px;
   margin-inline: auto;
 }
