@@ -14,13 +14,18 @@
   </head>
   <body>
     <header>
-      <div class="container">
-        <div id="userPhoto">
+      <div class="container flex">
+        <div id="user">
           <img
+            id="userPhoto"
             src="assets/images/User_Photo.png"
             alt="Foto de perfil do usuário"
           />
-          <img src="assets/icons/Code.svg" alt="Ícone de código em verde" />
+          <img
+            id="codeIcon"
+            src="assets/icons/Code.svg"
+            alt="Ícone de código em verde"
+          />
         </div>
         <div id="userDescription">
           <h2>Hello World! Meu nome é <span>Martina Santos</span> e sou</h2>
@@ -32,30 +37,30 @@
             desafios complexos.
           </p>
         </div>
-        <ul id="userAbilities">
-          <li>
+        <ul id="userAbilities" class="flex gap-16">
+          <li class="flex">
             <img src="assets/icons/GitHub.svg" alt="Logo do GitHub" />
             <p>GitHub</p>
           </li>
-          <li>
+          <li class="flex">
             <img src="assets/icons/HTML.svg" alt="Logo do HTML" />
             <p>HTML</p>
           </li>
-          <li>
+          <li class="flex">
             <img src="assets/icons/CSS.svg" alt="Logo do CSS" />
             <p>CSS</p>
           </li>
-          <li>
+          <li class="flex">
             <img src="assets/icons/JavaScript.svg" alt="Logo do Javascript" />
             <p>Javascript</p>
           </li>
-          <li>
+          <li class="flex">
             <img src="assets/icons/React.svg" alt="Logo do React" />
             <p>React</p>
           </li>
-          <li>
-            <img src="assets/icons/Node.js.svg" alt="Logo do Node.js" />
-            <p></p>
+          <li class="flex">
+            <img src="assets/icons/Node.svg" alt="Logo do Node.js" />
+            <p>Node.js</p>
           </li>
         </ul>
         <img
